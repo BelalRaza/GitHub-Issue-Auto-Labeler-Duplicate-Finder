@@ -58,6 +58,9 @@ flowchart LR
 - **No future information.** Only issues created *before* the new one are searched, and
   comments, final labels and closing reasons are never model inputs.
 
+Full architecture, with component, sequence and data-model diagrams:
+[`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md).
+
 ---
 
 ## Quick start
